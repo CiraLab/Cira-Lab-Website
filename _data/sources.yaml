@@ -45,6 +45,7 @@
   image: images/pubs/thermal.png
 
 - id: doi:10.1073/pnas.1808118115
+  image: images/pubs/dynamics.jpeg
 
 - id: doi:10.1039/c7sm02361h
   image: images/pubs/ogmaran.png
@@ -54,6 +55,7 @@
 - id: doi:10.48550/arXiv.1711.07102
 
 - id: doi:10.1039/c7lc00131b
+  image: images/pubs/swarms.png
 
 - id: doi:10.1371/journal.pone.0162602
 
