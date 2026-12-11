@@ -30,6 +30,8 @@
   orcid: 0000-0002-7818-2962
   plugin: sources.py
   file: sources.yaml
+  tags:
+  - SPOTs
   image: images/kleb.jpg
 - id: doi:10.64898/2026.03.17.712446
   title: Precise loading of scarce reagents on droplet microarrays
@@ -43,6 +45,8 @@
   orcid: 0000-0002-7818-2962
   plugin: sources.py
   file: sources.yaml
+  tags:
+  - SPOTs
   image: images/svl.jpg
 - id: doi:10.1039/D5LC00260E
   title: 'EZ-SPOTs: a simple, low-cost, high-throughput liquid handling platform applied
@@ -129,6 +133,8 @@
   publisher: Lab on a Chip
   date: '2026-01-01'
   link: https://doi.org/hcw5t7
+  tags:
+  - SPOTs
   image: images/ez.png
   plugin: sources.py
   file: sources.yaml
@@ -190,6 +196,8 @@
   publisher: openRxiv
   date: '2024-11-25'
   link: https://doi.org/hcw5vb
+  tags:
+  - SPOTs
   image: images/drugs.jpg
   plugin: sources.py
   file: sources.yaml
