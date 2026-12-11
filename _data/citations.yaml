@@ -32,6 +32,7 @@
   file: sources.yaml
   tags:
   - SPOTs
+  - Antibiotics
   image: images/pubs/kleb.jpg
 - id: doi:10.64898/2026.03.17.712446
   title: Precise loading of scarce reagents on droplet microarrays
@@ -90,6 +91,8 @@
   orcid: 0000-0002-7818-2962
   plugin: sources.py
   file: sources.yaml
+  tags:
+  - marangoni
   image: images/pubs/thermal.png
 - id: doi:10.1101/2024.01.17.575712
   title: 'Surface Patterned Omniphobic Tiles (SPOTs): a versatile platform for scalable
@@ -117,6 +120,7 @@
   image: images/pubs/spots.jpg
   tags:
   - SPOTs
+  - Antibiotics
   repo: greenelab/meta-review
   plugin: sources.py
   file: sources.yaml
@@ -136,6 +140,7 @@
   link: https://doi.org/hcw5t7
   tags:
   - SPOTs
+  - Antibiotics
   image: images/pubs/ez.png
   plugin: sources.py
   file: sources.yaml
@@ -159,6 +164,8 @@
   publisher: Lab on a Chip
   date: '2025-01-01'
   link: https://doi.org/g97bkv
+  tags:
+  - networks
   image: images/pubs/spray.png
   plugin: sources.py
   file: sources.yaml
@@ -174,6 +181,8 @@
   publisher: Nature Communications
   date: '2025-02-26'
   link: https://doi.org/g86gqx
+  tags:
+  - networks
   image: images/pubs/networks.jpg
   plugin: sources.py
   file: sources.yaml
@@ -214,6 +223,8 @@
   publisher: Proceedings of the National Academy of Sciences
   date: '2022-05-04'
   link: https://doi.org/hcw5vc
+  tags:
+  - marangoni
   image: images/pubs/marangoni.jpg
   plugin: sources.py
   file: sources.yaml
@@ -238,6 +249,8 @@
   publisher: Soft Matter
   date: '2018-01-01'
   link: https://doi.org/gpzrqj
+  tags:
+  - marangoni
   image: images/pubs/ogmaran.png
   plugin: sources.py
   file: sources.yaml
