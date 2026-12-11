@@ -4,6 +4,7 @@
   image: images/pubs/spots.jpg
   tags:
     - SPOTs
+    - Antibiotics
   repo: greenelab/meta-review
 
 - id: doi:10.64898/2026.08.13.744445
@@ -12,11 +13,13 @@
 - id: doi:10.1039/d5lc00260e
   tags:
     - SPOTs
+    - Antibiotics
   image: images/pubs/ez.png
 
 - id: doi:10.64898/2026.06.04.730180
   tags:
     - SPOTs
+    - Antibiotics
   image: images/pubs/kleb.jpg
 
 - id: doi:10.64898/2026.03.17.712446
@@ -28,9 +31,13 @@
   image: images/pubs/colony.png
 
 - id: doi:10.1039/d4lc00656a
+  tags:
+    - networks
   image: images/pubs/spray.png
 
 - id: doi:10.1038/s41467-024-54342-7
+  tags:
+    - networks
   image: images/pubs/networks.jpg
 
 - id: doi:10.1101/2024.11.25.625231
@@ -39,15 +46,21 @@
   image: images/pubs/drugs.jpg
 
 - id: doi:10.1073/pnas.2120432119
+  tags:
+    - marangoni
   image: images/pubs/marangoni.jpg
 
 - id: doi:10.1103/PhysRevLett.127.024502
+  tags:
+    - marangoni
   image: images/pubs/thermal.png
 
 - id: doi:10.1073/pnas.1808118115
   image: images/pubs/dynamics.jpeg
 
 - id: doi:10.1039/c7sm02361h
+  tags:
+    - marangoni
   image: images/pubs/ogmaran.png
 
 - id: doi:10.48550/arXiv.1711.06404
