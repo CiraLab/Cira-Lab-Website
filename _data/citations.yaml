@@ -226,6 +226,7 @@
   publisher: Proceedings of the National Academy of Sciences
   date: '2018-09-28'
   link: https://doi.org/gfhn52
+  image: images/pubs/dynamics.jpeg
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1039/c7sm02361h
@@ -292,6 +293,7 @@
   publisher: Lab on a Chip
   date: '2017-01-01'
   link: https://doi.org/hcw5vh
+  image: images/pubs/swarms.png
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1371/journal.pone.0162602
