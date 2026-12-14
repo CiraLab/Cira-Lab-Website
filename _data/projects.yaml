@@ -1,22 +1,21 @@
-- title: Cool Dataset
-  subtitle: a subtitle
+- title: Surface Patterned Ombiphobic Tiles (SPOTs)
+  subtitle: An accesible liquid handling platform
   group: featured
   image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  link: https://www.biorxiv.org/content/10.1101/2024.01.17.575712v1.full
+  description: The Cira Lab has developed Surface Patterned Omniphobic Tiles (SPOTs), a liquid handling platform that makes it accesible to conduct high-throughput experiments. These devices can handle a range of liquid types and volumes (<10 nanoliters to >10 microliters). We demonstrate how these capabilities facilitate diverse experiments including testing antibiotic combinations for synergy and antagonism, material screening of perovskites, genotyping microbial isolates, and profiling the effect of media additives on the growth of gut microbes.  
   repo: greenelab/lab-website-template
   tags:
-    - resource
+    - publication
 
-- title: Cool Package
+- title: Elastomeric focusing
   subtitle: a subtitle
-  group: featured
   image: images/photo.jpg
   link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  description: This work combined electronics with fludics to create an electrically controlled microfluidic valve. Heating causes thermal expansion of an elastomer layer which is "focused" by adjacent rigid confining layers into amplified displacements which are used to seal a microfluidic channel. 
   repo: greenelab/lab-website-template
   tags:
-    - resource
+    - publication
 
 - title: Cool Tutorial
   subtitle: a subtitle
